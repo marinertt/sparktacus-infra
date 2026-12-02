@@ -1,0 +1,12 @@
+project_services = {
+  "ralphguard-2026" = [
+    "artifactregistry.googleapis.com",
+    "cloudbuild.googleapis.com",
+    "iam.googleapis.com",
+    "run.googleapis.com",
+    "secretmanager.googleapis.com",
+    "storage.googleapis.com",
+  ]
+}
+
+project_iam_members = {}
